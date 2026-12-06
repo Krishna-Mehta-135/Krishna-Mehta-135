@@ -1,36 +1,8 @@
 {
   "username": "Krishna-Mehta-135",
-  "fetched_at": "2026-12-05T15:34:20.698006+00:00",
-  "total_contributions": 2032,
+  "fetched_at": "2026-12-06T15:37:15.411341+00:00",
+  "total_contributions": 2039,
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "level": 0
@@ -1485,17 +1457,21 @@
     },
     {
       "date": "2026-12-05",
-      "level": 1
+      "level": 2
+    },
+    {
+      "date": "2026-12-06",
+      "level": 0
     }
   ],
   "stats": {
-    "current_streak": 118,
+    "current_streak": 0,
     "longest_streak": 118,
     "active_days": 223,
     "level_counts": {
-      "0": 148,
-      "1": 167,
-      "2": 26,
+      "0": 142,
+      "1": 166,
+      "2": 27,
       "3": 18,
       "4": 12
     }
